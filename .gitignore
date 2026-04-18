@@ -1,0 +1,45 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.DS_Store
+Thumbs.db
+
+raw_data/
+downloads_inbox/
+output/
+GBD/
+docs/
+charls_project_template/
+
+2. ELSA 英国/
+3. HRS  美国/
+4. KLoSA 韩国/
+5. LASI 印度/
+6. MHAS 墨西哥/
+7.SHARE 欧洲/
+
+2011/
+2012/
+2013/
+2014/
+2015/
+2018/
+2020/
+206.NHANES资料/
+NHANES数据/
+
+*.dta
+*.parquet
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.rar
+*.docx
+*.pdf
+
+!scripts/*.py
+!scripts/*.ps1
+!AGENTS.md
